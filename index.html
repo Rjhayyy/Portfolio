@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -13,302 +14,387 @@
 
     <title>Rjhay</title>
   </head>
+
   <body class="bg-[#FFECCE] font-sans">
-    <nav class="sticky top-0 z-50 flex justify-center pt-5 pb-3">
+    <!-- NAVBAR -->
+    <nav class="sticky top-0 z-50 flex justify-center pt-5 pb-3 mb-24">
       <div
         id="navbar-pill"
-        class="flex items-center gap-8 bg-[#493B2C] text-[#FFECCE] px-8 py-4 rounded-full transition-all duration-300"
+        class="flex items-center gap-8 rounded-full bg-[#493B2C] px-8 py-4 text-[#FFECCE] transition-all duration-300"
       >
         <a
           href="#home"
-          class="px-4 py-2 rounded-full hover:bg-[#D9A86C] hover:text-[#493B2C] transition-all duration-300"
-          >Home</a
+          class="rounded-full px-4 py-2 transition-all duration-300 hover:bg-[#D9A86C] hover:text-[#493B2C]"
         >
+          Home
+        </a>
         <a
           href="#education"
-          class="px-4 py-2 rounded-full hover:bg-[#D9A86C] hover:text-[#493B2C] transition-all duration-300"
-          >Education</a
+          class="rounded-full px-4 py-2 transition-all duration-300 hover:bg-[#D9A86C] hover:text-[#493B2C]"
         >
+          Education
+        </a>
         <a
           href="#projects"
-          class="px-4 py-2 rounded-full hover:bg-[#D9A86C] hover:text-[#493B2C] transition-all duration-300"
-          >Projects</a
+          class="rounded-full px-4 py-2 transition-all duration-300 hover:bg-[#D9A86C] hover:text-[#493B2C]"
         >
+          Projects
+        </a>
         <a
           href="#contact"
-          class="px-4 py-2 rounded-full hover:bg-[#D9A86C] hover:text-[#493B2C] transition-all duration-300"
-          >Contact</a
+          class="rounded-full px-4 py-2 transition-all duration-300 hover:bg-[#D9A86C] hover:text-[#493B2C]"
         >
+          Contact
+        </a>
       </div>
     </nav>
 
+    <!-- HOME -->
     <section
       id="home"
-      class="min-h-screen flex flex-col items-center justify-center text-center px-6 pt-20"
+      class="min-h-[55vh] flex flex-col items-center justify-start text-center px-6 pt-20"
     >
-      <h1 class="text-4xl md:text-6xl font-bold text-[#493B2C]">
+      <h1 class="text-4xl font-bold text-[#493B2C] md:text-6xl">
         Rhonel Jhames Garcia Jr.
       </h1>
 
-      <p class="text-lg text-[#493B2C] mt-4">Computer Science Student</p>
+      <p class="mt-4 text-lg text-[#493B2C]">Computer Science Student</p>
+      <p class="mt-2 text-sm text-[#A3A083]">Antipolo City, PH</p>
 
-      <p class="text-sm text-[#A3A083] mt-2">Antipolo City, PH</p>
-
-      <p class="text-[#493B2C] mt-6 max-w-xl">
+      <p class="mt-6 max-w-xl text-[#493B2C]">
         Building practical applications and exploring the world of software
         development.
       </p>
 
-      <!--LINE DIVIDER-->
-      <div class="w-full max-w-md h-px bg-[#D9A86C] mx-auto my-10"></div>
+      <!-- LINE DIVIDER -->
+      <div class="mx-auto my-10 h-px w-full max-w-md bg-[#D9A86C]"></div>
 
+      <!-- TECHNOLOGIES & TOOLS -->
       <div class="mt-1">
-        <h2 class="text-sm font-semibold text-[#493B2C] mb-4">
-          Technologies & Tools
+        <h2 class="mb-4 text-sm font-semibold text-[#493B2C]">
+          Technologies &amp; Tools
         </h2>
 
-        <div class="w-full flex flex-wrap justify-center gap-x-4 gap-y-3 px-4">
+        <div class="flex w-full flex-wrap justify-center gap-x-4 gap-y-3 px-4">
           <!-- GitHub -->
           <div
-            class="flex items-center gap-2 bg-[#F5E2C5] px-4 py-2 rounded-full"
+            class="flex items-center gap-2 rounded-full bg-[#F5E2C5] px-4 py-2"
           >
             <img
               src="https://cdn.simpleicons.org/github/493B2C"
               alt="GitHub logo"
-              class="w-5 h-5"
+              class="h-5 w-5"
             />
-            <span class="text-sm text-[#493B2C] font-medium">GitHub</span>
+            <span class="text-sm font-medium text-[#493B2C]">GitHub</span>
           </div>
 
           <!-- Git -->
           <div
-            class="flex items-center gap-2 bg-[#F5E2C5] px-4 py-2 rounded-full"
+            class="flex items-center gap-2 rounded-full bg-[#F5E2C5] px-4 py-2"
           >
             <img
               src="https://cdn.simpleicons.org/git/493B2C"
               alt="Git logo"
-              class="w-5 h-5"
+              class="h-5 w-5"
             />
-            <span class="text-sm text-[#493B2C] font-medium">Git</span>
+            <span class="text-sm font-medium text-[#493B2C]">Git</span>
           </div>
 
           <!-- HTML -->
           <div
-            class="flex items-center gap-2 bg-[#F5E2C5] px-4 py-2 rounded-full"
+            class="flex items-center gap-2 rounded-full bg-[#F5E2C5] px-4 py-2"
           >
             <img
               src="https://cdn.simpleicons.org/html5/493B2C"
               alt="HTML5 logo"
-              class="w-5 h-5"
+              class="h-5 w-5"
             />
-            <span class="text-sm text-[#493B2C] font-medium">HTML</span>
+            <span class="text-sm font-medium text-[#493B2C]">HTML</span>
           </div>
 
           <!-- CSS -->
           <div
-            class="flex items-center gap-2 bg-[#F5E2C5] px-4 py-2 rounded-full"
+            class="flex items-center gap-2 rounded-full bg-[#F5E2C5] px-4 py-2"
           >
             <img
               src="https://cdn.simpleicons.org/css/493B2C"
               alt="CSS logo"
-              class="w-5 h-5"
+              class="h-5 w-5"
             />
-            <span class="text-sm text-[#493B2C] font-medium">CSS</span>
+            <span class="text-sm font-medium text-[#493B2C]">CSS</span>
           </div>
 
           <!-- Tailwind CSS -->
           <div
-            class="flex items-center gap-2 bg-[#F5E2C5] px-4 py-2 rounded-full"
+            class="flex items-center gap-2 rounded-full bg-[#F5E2C5] px-4 py-2"
           >
             <img
               src="https://cdn.simpleicons.org/tailwindcss/493B2C"
               alt="Tailwind CSS logo"
-              class="w-5 h-5"
+              class="h-5 w-5"
             />
-            <span class="text-sm text-[#493B2C] font-medium">Tailwind CSS</span>
+            <span class="text-sm font-medium text-[#493B2C]">Tailwind CSS</span>
           </div>
 
           <!-- Python -->
           <div
-            class="flex items-center gap-2 bg-[#F5E2C5] px-4 py-2 rounded-full"
+            class="flex items-center gap-2 rounded-full bg-[#F5E2C5] px-4 py-2"
           >
             <img
               src="https://cdn.simpleicons.org/python/493B2C"
               alt="Python logo"
-              class="w-5 h-5"
+              class="h-5 w-5"
             />
-            <span class="text-sm text-[#493B2C] font-medium">Python</span>
+            <span class="text-sm font-medium text-[#493B2C]">Python</span>
           </div>
 
           <!-- Java -->
           <div
-            class="flex items-center gap-2 bg-[#F5E2C5] px-4 py-2 rounded-full"
+            class="flex items-center gap-2 rounded-full bg-[#F5E2C5] px-4 py-2"
           >
             <img
               src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg"
               alt="Java logo"
-              class="w-5 h-5 grayscale"
+              class="h-5 w-5 grayscale"
             />
-            <span class="text-sm text-[#493B2C] font-medium">Java</span>
+            <span class="text-sm font-medium text-[#493B2C]">Java</span>
           </div>
         </div>
       </div>
 
-      <div class="flex gap-4 mt-8">
+      <!-- HERO BUTTONS -->
+      <div class="mt-8 flex gap-4">
         <a
           href="#projects"
-          class="bg-[#493B2C] text-[#FFECCE] px-6 py-3 rounded-full hover:bg-[#D9A86C] hover:text-[#493B2C] transition-all duration-300"
+          class="rounded-full bg-[#493B2C] px-6 py-3 text-[#FFECCE] transition-all duration-300 hover:bg-[#D9A86C] hover:text-[#493B2C]"
         >
           View Projects
         </a>
 
         <a
           href="#contact"
-          class="border border-[#493B2C] text-[#493B2C] px-6 py-3 rounded-full hover:bg-[#493B2C] hover:text-[#FFECCE] transition-all duration-300"
+          class="rounded-full border border-[#493B2C] px-6 py-3 text-[#493B2C] transition-all duration-300 hover:bg-[#493B2C] hover:text-[#FFECCE]"
         >
           Contact Me
         </a>
       </div>
-
-      <section id="education" class="py-20 px-6">
-        <div class="max-w-3xl mx-auto">
-          <h2 class="text-3xl font-bold text-[#493B2C]">Education</h2>
-
-          <p class="text-sm text-[#A3A083] mt-2 mb-12">My Academic Journey</p>
-
-          <div class="border-l-2 border-[#D9A86C] ml-3 pl-6 space-y-10">
-            <!-- Current College -->
-            <div class="relative text-left">
-              <div
-                class="absolute -left-[33px] top-1 w-4 h-4 rounded-full bg-[#D9A86C]"
-              ></div>
-
-              <p class="text-sm text-[#A3A083]">Present</p>
-
-              <h3 class="text-lg font-semibold text-[#493B2C]">
-                Bachelor of Science in Information Technology
-              </h3>
-
-              <p class="text-[#493B2C]">
-                World Citi Colleges · Antipolo, Rizal
-              </p>
-
-              <p class="text-sm text-[#A3A083] mt-2">
-                Pursuing Information Technology while maintaining a strong
-                academic interest in Computer Science.
-              </p>
-            </div>
-
-            <!-- Previous College -->
-            <div class="relative text-left">
-              <div
-                class="absolute -left-[33px] top-1 w-4 h-4 rounded-full bg-[#D9A86C]"
-              ></div>
-
-              <h3 class="text-lg font-semibold text-[#493B2C]">College</h3>
-
-              <p class="text-[#493B2C]">STI College Ortigas-Cainta</p>
-
-              <p class="text-sm text-[#A3A083]">
-                Completed 2 years as Bachelor of Science in Computer Science
-              </p>
-            </div>
-
-            <!-- Senior High School -->
-            <div class="relative text-left">
-              <div
-                class="absolute -left-[33px] top-1 w-4 h-4 rounded-full bg-[#D9A86C]"
-              ></div>
-
-              <h3 class="text-lg font-semibold text-[#493B2C]">
-                Senior High School
-              </h3>
-
-              <p class="text-[#493B2C]">
-                World Citi Colleges · Antipolo, Rizal
-              </p>
-              <p class="text-sm text-[#A3A083]">
-                Graduated with a strand of TVL - Information and Communications
-                Technology
-              </p>
-            </div>
-
-            <!-- High School -->
-            <div class="relative text-left">
-              <div
-                class="absolute -left-[33px] top-1 w-4 h-4 rounded-full bg-[#D9A86C]"
-              ></div>
-
-              <h3 class="text-lg font-semibold text-[#493B2C]">High School</h3>
-
-              <p class="text-[#493B2C]">Sta. Dorotea Academy · Teresa, Rizal</p>
-            </div>
-
-            <!-- Elementary -->
-            <div class="relative text-left">
-              <div
-                class="absolute -left-[33px] top-1 w-4 h-4 rounded-full bg-[#D9A86C]"
-              ></div>
-
-              <h3 class="text-lg font-semibold text-[#493B2C]">Elementary</h3>
-
-              <p class="text-[#493B2C]">
-                Palm Crest International School · Riyadh, Saudi Arabia
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
     </section>
-    <section id="projects" class="py-20 px-6">
-      <div class="max-w-5xl mx-auto">
-        <h2 class="text-3xl font-bold text-[#493B2C] text-center">Projects</h2>
 
-        <p class="text-sm text-[#A3A083] mt-2 mb-12 text-center">
-          Things I've built
+    <!-- EDUCATION -->
+
+    <section id="education" class="px-6 py-20">
+      <div class="mx-auto max-w-5xl">
+        <h2 class="text-center text-3xl font-bold text-[#493B2C]">Education</h2>
+
+        <p class="mb-12 mt-2 text-center text-sm text-[#A3A083]">
+          My Academic Journey
         </p>
 
-        <div class="grid grid-cols-2 gap-5">
+        <div class="grid grid-cols-1 gap-5">
+          <!-- Current College -->
+          <div
+            class="rounded-2xl bg-[#F5E2C5] p-6 shadow-md shadow-[#493B2C]/10"
+          >
+            <div class="flex items-center justify-between">
+              <p class="text-sm font-medium text-[#A3A083]">College</p>
 
-    <!-- Player Statistics Tracker -->
-    <div class="bg-[#F5E2C5] rounded-2xl p-6">
+              <span
+                class="rounded-full bg-[#D9A86C] px-3 py-1 text-xs font-bold text-[#493B2C]"
+              >
+                CURRENT
+              </span>
+            </div>
 
-        <div class="flex items-center gap-3">
-            <h3 class="text-xl font-bold text-[#493B2C]">
-                Player Statistics Tracker
+            <h3 class="mt-2 text-xl font-bold text-[#493B2C]">
+              World Citi Colleges
             </h3>
 
-            <img
-                src="https://cdn.simpleicons.org/python/493B2C"
-                alt="Python logo"
-                class="w-7 h-7"
-            >
-        </div>
+            <p class="mt-1 text-sm text-[#A3A083]">Antipolo, Rizal</p>
 
-        <p class="text-sm text-[#493B2C] mt-3 leading-relaxed">
-            A Python-based command-line application for managing player
-            statistics. Features include adding, updating, searching, and
-            viewing player records, with input validation and exception
-            handling.
-        </p>
+            <p class="mt-3 text-[#493B2C]">
+              Bachelor of Science in Information Technology
+            </p>
 
-    </div>
+            <p class="mt-2 text-sm text-[#A3A083]">
+              Pursuing Information Technology while maintaining a strong
+              academic interest in Computer Science.
+            </p>
+          </div>
 
-    <!-- More Projects Coming Soon -->
-    <div class="bg-[#F5E2C5] rounded-2xl p-6">
+          <!-- Previous College -->
+          <div
+            class="rounded-2xl bg-[#F5E2C5] p-6 shadow-md shadow-[#493B2C]/10"
+          >
+            <p class="text-sm font-medium text-[#A3A083]">College</p>
 
-        <h3 class="text-xl font-bold text-[#493B2C]">
-            More Projects Coming Soon!
-        </h3>
+            <h3 class="mt-2 text-xl font-bold text-[#493B2C]">STI College</h3>
 
-        <p class="text-sm text-[#A3A083] mt-3">
-            Currently working on new projects. Stay tuned!
-        </p>
+            <p class="mt-1 text-sm text-[#A3A083]">Ortigas-Cainta</p>
+
+            <p class="mt-3 text-[#493B2C]">
+              Studied Computer Science for 2 Years
+            </p>
+          </div>
+
+          <!-- Senior High School -->
+          <div
+            class="rounded-2xl bg-[#F5E2C5] p-6 shadow-md shadow-[#493B2C]/10"
+          >
+            <p class="text-sm font-medium text-[#A3A083]">Senior High School</p>
+
+            <h3 class="mt-2 text-xl font-bold text-[#493B2C]">
+              World City Colleges
+            </h3>
+
+            <p class="mt-1 text-sm text-[#A3A083]">Antipolo, Rizal</p>
+          </div>
+
+          <!-- High School -->
+          <div
+            class="rounded-2xl bg-[#F5E2C5] p-6 shadow-md shadow-[#493B2C]/10"
+          >
+            <p class="text-sm font-medium text-[#A3A083]">High School</p>
+
+            <h3 class="mt-2 text-xl font-bold text-[#493B2C]">
+              Sta. Dorotea Academy
+            </h3>
+
+            <p class="mt-1 text-sm text-[#A3A083]">Teresa, Rizal</p>
+          </div>
+
+          <!-- Elementary -->
+          <div
+            class="rounded-2xl bg-[#F5E2C5] p-6 shadow-md shadow-[#493B2C]/10"
+          >
+            <p class="text-sm font-medium text-[#A3A083]">Elementary</p>
+
+            <h3 class="mt-2 text-xl font-bold text-[#493B2C]">
+              Palm Crest International School
+            </h3>
+
+            <p class="mt-1 text-sm text-[#A3A083]">Riyadh, Saudi Arabia</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!--THIS JAVASCRIPT PART WAS WITH AI HELP, I HAVENT LEARNED JS YET as of 12/18/2026-->
+    <!-- PROJECTS -->
+    <section id="projects" class="px-6 py-20">
+      <div class="mx-auto max-w-5xl">
+        <h2 class="text-center text-3xl font-bold text-[#493B2C]">Projects</h2>
+        <p class="mb-12 mt-2 text-center text-sm text-[#A3A083]">
+          Things I've built
+        </p>
+
+        <div class="grid grid-cols-2 gap-5">
+          <!-- Player Statistics Tracker -->
+          <div
+            class="bg-[#F5E2C5] rounded-2xl p-6 shadow-md shadow-[#493B2C]/10 hover:-translate-y-1 hover:shadow-lg transition-all duration-300"
+          >
+            <div class="flex items-center gap-3">
+              <h3 class="text-xl font-bold text-[#493B2C]">
+                Player Statistics Tracker
+              </h3>
+              <img
+                src="https://cdn.simpleicons.org/python/493B2C"
+                alt="Python logo"
+                class="h-7 w-7"
+              />
+            </div>
+
+            <p class="mt-3 text-sm leading-relaxed text-[#493B2C]">
+              A Python-based command-line application for managing player
+              statistics. Features include adding, updating, searching, and
+              viewing player records, with input validation and exception
+              handling.
+            </p>
+          </div>
+
+          <!-- More Projects Coming Soon -->
+          <div
+            class="bg-[#F5E2C5] rounded-2xl p-6 shadow-md shadow-[#493B2C]/10 hover:-translate-y-1 hover:shadow-lg transition-all duration-300"
+          >
+            <h3 class="text-xl font-bold text-[#493B2C]">
+              More Projects Coming Soon!
+            </h3>
+            <p class="mt-3 text-sm text-[#A3A083]">
+              Currently working on new projects. Stay tuned!
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="px-6 py-20">
+      <div class="mx-auto max-w-5xl">
+        <h2 class="text-center text-3xl font-bold text-[#493B2C]">
+          Get In Touch
+        </h2>
+        <p class="mb-12 mt-2 text-center text-sm text-[#A3A083]">
+          Let's connect and talk!
+        </p>
+
+        <div class="grid grid-cols-3 gap-5">
+          <!-- Email -->
+          <a
+            href="mailto:rhonel.jhames.rjg@gmail.com"
+            class="bg-[#F5E2C5] rounded-2xl p-6 text-center shadow-md shadow-[#493B2C]/10 hover:bg-[#D9A86C] transition-all duration-300"
+          >
+            <img
+              src="https://cdn.simpleicons.org/gmail/493B2C"
+              alt="Gmail logo"
+              class="mx-auto h-8 w-8"
+            />
+            <h3 class="mt-3 font-bold text-[#493B2C]">Email</h3>
+            <p class="mt-2 break-all text-sm text-[#493B2C]">
+              rhonel.jhames.rjg@gmail.com
+            </p>
+          </a>
+
+          <!-- GitHub -->
+          <a
+            href="https://github.com/Rjhayyy"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="bg-[#F5E2C5] rounded-2xl p-6 text-center shadow-md shadow-[#493B2C]/10 hover:bg-[#D9A86C] transition-all duration-300"
+          >
+            <img
+              src="https://cdn.simpleicons.org/github/493B2C"
+              alt="GitHub logo"
+              class="mx-auto h-8 w-8"
+            />
+            <h3 class="mt-3 font-bold text-[#493B2C]">GitHub</h3>
+            <p class="mt-2 text-sm text-[#493B2C]">Explore my projects</p>
+          </a>
+
+          <!-- LinkedIn -->
+          <a
+            href="https://www.linkedin.com/in/rhonel-jhames-garcia-jr-6a010a422/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="bg-[#F5E2C5] rounded-2xl p-6 text-center shadow-md shadow-[#493B2C]/10 hover:bg-[#D9A86C] transition-all duration-300"
+          >
+            <!--ICON DIDNT WORK, USED SVG INSTEAD-->
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              class="w-8 h-8 mx-auto"
+              fill="#493B2C"
+            >
+              <path
+                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.245V9h3.414v1.561h.049c.476-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+              />
+            </svg>
+            <h3 class="mt-3 font-bold text-[#493B2C]">LinkedIn</h3>
+            <p class="mt-2 text-sm text-[#493B2C]">Connect with me</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- NAVBAR SHRINK ON SCROLL -->
+    <!-- JavaScript assisted by AI; not yet studied as of 12/18/2026. -->
     <script>
       const navbar = document.getElementById("navbar-pill");
 
@@ -317,13 +403,11 @@
           navbar.classList.replace("px-8", "px-3");
           navbar.classList.replace("py-4", "py-1");
           navbar.classList.replace("gap-8", "gap-3");
-
           navbar.classList.add("scale-90");
         } else {
           navbar.classList.replace("px-3", "px-8");
           navbar.classList.replace("py-1", "py-4");
           navbar.classList.replace("gap-3", "gap-8");
-
           navbar.classList.remove("scale-90");
         }
       });
