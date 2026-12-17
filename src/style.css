@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", sans-serif;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #ffecce;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d9a86c;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #493b2c;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #d9a86c #ffecce;
+}
