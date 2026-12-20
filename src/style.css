@@ -12,7 +12,7 @@ section {
   scroll-margin-top: 100px;
 }
 
-/* Custom Scrollbar */
+/* SCROLLBAR TO */
 ::-webkit-scrollbar {
   width: 10px;
 }

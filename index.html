@@ -18,32 +18,40 @@
 
   <body class="bg-[#FFECCE] font-sans">
     <!-- NAVBAR -->
-    <nav class="sticky top-0 z-50 flex justify-center pt-5 pb-3 mb-24">
+
+    <nav class="sticky top-0 z-50 flex justify-center px-2 pt-5 pb-3 mb-24">
       <div
         id="navbar-pill"
-        class="flex items-center gap-8 rounded-full bg-[#493B2C] px-8 py-4 text-[#FFECCE] transition-all duration-300"
+        class="flex w-full items-center justify-between rounded-full bg-[#493B2C] px-2 py-2 text-[#FFECCE] transition-all duration-300 ease-in-out min-[200px]:gap-0 md:w-fit md:gap-8 md:px-8 md:py-4"
       >
+        <!-- Home -->
         <a
           href="#home"
-          class="rounded-full px-4 py-2 transition-all duration-300 hover:bg-[#D9A86C] hover:text-[#493B2C]"
+          class="whitespace-nowrap rounded-full px-1 py-2 text-[10px] transition-all duration-300 hover:bg-[#D9A86C] hover:text-[#493B2C] min-[200px]:text-[11px] min-[280px]:px-2 md:px-4 md:py-2 md:text-base"
         >
           Home
         </a>
+
+        <!-- Education -->
         <a
           href="#education"
-          class="rounded-full px-4 py-2 transition-all duration-300 hover:bg-[#D9A86C] hover:text-[#493B2C]"
+          class="whitespace-nowrap rounded-full px-1 py-2 text-[10px] transition-all duration-300 hover:bg-[#D9A86C] hover:text-[#493B2C] min-[200px]:text-[11px] min-[280px]:px-2 md:px-4 md:py-2 md:text-base"
         >
           Education
         </a>
+
+        <!-- Projects -->
         <a
           href="#projects"
-          class="rounded-full px-4 py-2 transition-all duration-300 hover:bg-[#D9A86C] hover:text-[#493B2C]"
+          class="whitespace-nowrap rounded-full px-1 py-2 text-[10px] transition-all duration-300 hover:bg-[#D9A86C] hover:text-[#493B2C] min-[200px]:text-[11px] min-[280px]:px-2 md:px-4 md:py-2 md:text-base"
         >
           Projects
         </a>
+
+        <!-- Contact -->
         <a
           href="#contact"
-          class="rounded-full px-4 py-2 transition-all duration-300 hover:bg-[#D9A86C] hover:text-[#493B2C]"
+          class="whitespace-nowrap rounded-full px-1 py-2 text-[10px] transition-all duration-300 hover:bg-[#D9A86C] hover:text-[#493B2C] min-[200px]:text-[11px] min-[280px]:px-2 md:px-4 md:py-2 md:text-base"
         >
           Contact
         </a>
@@ -51,6 +59,7 @@
     </nav>
 
     <!-- HOME -->
+
     <section
       id="home"
       class="min-h-[55vh] flex flex-col items-center justify-start text-center px-6 pt-20"
@@ -183,20 +192,20 @@
 
     <!-- EDUCATION -->
 
-    <section id="education" class="px-6 py-20">
+    <section id="education" class="px-4 py-16 sm:px-6 sm:py-20">
       <div class="mx-auto max-w-5xl">
         <h2 class="text-center text-3xl font-bold text-[#493B2C]">Education</h2>
 
-        <p class="mb-12 mt-2 text-center text-sm text-[#A3A083]">
+        <p class="mb-10 mt-2 text-center text-sm text-[#A3A083] sm:mb-12">
           My Academic Journey
         </p>
 
-        <div class="grid grid-cols-1 gap-5">
+        <div class="grid grid-cols-1 gap-4 sm:gap-5">
           <!-- Current College -->
           <div
-            class="rounded-2xl bg-[#F5E2C5] p-6 shadow-md shadow-[#493B2C]/10"
+            class="min-w-0 rounded-2xl bg-[#F5E2C5] p-4 shadow-md shadow-[#493B2C]/10 sm:p-6"
           >
-            <div class="flex items-center justify-between">
+            <div class="flex flex-wrap items-center justify-between gap-2">
               <p class="text-sm font-medium text-[#A3A083]">College</p>
 
               <span
@@ -206,17 +215,17 @@
               </span>
             </div>
 
-            <h3 class="mt-2 text-xl font-bold text-[#493B2C]">
+            <h3 class="mt-2 break-words text-xl font-bold text-[#493B2C]">
               World Citi Colleges
             </h3>
 
             <p class="mt-1 text-sm text-[#A3A083]">Antipolo, Rizal</p>
 
-            <p class="mt-3 text-[#493B2C]">
+            <p class="mt-3 break-words text-[#493B2C]">
               Bachelor of Science in Information Technology
             </p>
 
-            <p class="mt-2 text-sm text-[#A3A083]">
+            <p class="mt-2 break-words text-sm text-[#A3A083]">
               Pursuing Information Technology while maintaining a strong
               academic interest in Computer Science.
             </p>
@@ -224,26 +233,28 @@
 
           <!-- Previous College -->
           <div
-            class="rounded-2xl bg-[#F5E2C5] p-6 shadow-md shadow-[#493B2C]/10"
+            class="min-w-0 rounded-2xl bg-[#F5E2C5] p-4 shadow-md shadow-[#493B2C]/10 sm:p-6"
           >
             <p class="text-sm font-medium text-[#A3A083]">College</p>
 
-            <h3 class="mt-2 text-xl font-bold text-[#493B2C]">STI College</h3>
+            <h3 class="mt-2 break-words text-xl font-bold text-[#493B2C]">
+              STI College
+            </h3>
 
             <p class="mt-1 text-sm text-[#A3A083]">Ortigas-Cainta</p>
 
-            <p class="mt-3 text-[#493B2C]">
+            <p class="mt-3 break-words text-[#493B2C]">
               Studied Computer Science for 2 Years
             </p>
           </div>
 
           <!-- Senior High School -->
           <div
-            class="rounded-2xl bg-[#F5E2C5] p-6 shadow-md shadow-[#493B2C]/10"
+            class="min-w-0 rounded-2xl bg-[#F5E2C5] p-4 shadow-md shadow-[#493B2C]/10 sm:p-6"
           >
             <p class="text-sm font-medium text-[#A3A083]">Senior High School</p>
 
-            <h3 class="mt-2 text-xl font-bold text-[#493B2C]">
+            <h3 class="mt-2 break-words text-xl font-bold text-[#493B2C]">
               World City Colleges
             </h3>
 
@@ -252,11 +263,11 @@
 
           <!-- High School -->
           <div
-            class="rounded-2xl bg-[#F5E2C5] p-6 shadow-md shadow-[#493B2C]/10"
+            class="min-w-0 rounded-2xl bg-[#F5E2C5] p-4 shadow-md shadow-[#493B2C]/10 sm:p-6"
           >
             <p class="text-sm font-medium text-[#A3A083]">High School</p>
 
-            <h3 class="mt-2 text-xl font-bold text-[#493B2C]">
+            <h3 class="mt-2 break-words text-xl font-bold text-[#493B2C]">
               Sta. Dorotea Academy
             </h3>
 
@@ -265,11 +276,11 @@
 
           <!-- Elementary -->
           <div
-            class="rounded-2xl bg-[#F5E2C5] p-6 shadow-md shadow-[#493B2C]/10"
+            class="min-w-0 rounded-2xl bg-[#F5E2C5] p-4 shadow-md shadow-[#493B2C]/10 sm:p-6"
           >
             <p class="text-sm font-medium text-[#A3A083]">Elementary</p>
 
-            <h3 class="mt-2 text-xl font-bold text-[#493B2C]">
+            <h3 class="mt-2 break-words text-xl font-bold text-[#493B2C]">
               Palm Crest International School
             </h3>
 
@@ -279,73 +290,28 @@
       </div>
     </section>
 
-    <!-- PROJECTS -->
-    <section id="projects" class="px-6 py-20">
-      <div class="mx-auto max-w-5xl">
-        <h2 class="text-center text-3xl font-bold text-[#493B2C]">Projects</h2>
-        <p class="mb-12 mt-2 text-center text-sm text-[#A3A083]">
-          Things I've built
-        </p>
-
-        <div class="grid grid-cols-2 gap-5">
-          <!-- Player Statistics Tracker -->
-          <div
-            class="bg-[#F5E2C5] rounded-2xl p-6 shadow-md shadow-[#493B2C]/10 hover:-translate-y-1 hover:shadow-lg transition-all duration-300"
-          >
-            <div class="flex items-center gap-3">
-              <h3 class="text-xl font-bold text-[#493B2C]">
-                Player Statistics Tracker
-              </h3>
-              <img
-                src="https://cdn.simpleicons.org/python/493B2C"
-                alt="Python logo"
-                class="h-7 w-7"
-              />
-            </div>
-
-            <p class="mt-3 text-sm leading-relaxed text-[#493B2C]">
-              A Python-based command-line application for managing player
-              statistics. Features include adding, updating, searching, and
-              viewing player records, with input validation and exception
-              handling.
-            </p>
-          </div>
-
-          <!-- More Projects Coming Soon -->
-          <div
-            class="bg-[#F5E2C5] rounded-2xl p-6 shadow-md shadow-[#493B2C]/10 hover:-translate-y-1 hover:shadow-lg transition-all duration-300"
-          >
-            <h3 class="text-xl font-bold text-[#493B2C]">
-              More Projects Coming Soon!
-            </h3>
-            <p class="mt-3 text-sm text-[#A3A083]">
-              Currently working on new projects. Stay tuned!
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- CONTACT -->
-    <section id="contact" class="px-6 py-20">
+
+    <section id="contact" class="px-4 py-16 sm:px-6 sm:py-20">
       <div class="mx-auto max-w-5xl">
         <h2 class="text-center text-3xl font-bold text-[#493B2C]">
           Get In Touch
         </h2>
-        <p class="mb-12 mt-2 text-center text-sm text-[#A3A083]">
+
+        <p class="mb-10 mt-2 text-center text-sm text-[#A3A083] sm:mb-12">
           Let's connect and talk!
         </p>
 
-        <div class="grid grid-cols-3 gap-5">
+        <div class="grid grid-cols-1 gap-4 sm:grid-cols-3 sm:gap-5">
           <!-- Email -->
           <a
             href="mailto:rhonel.jhames.rjg@gmail.com"
-            class="bg-[#F5E2C5] rounded-2xl p-6 text-center shadow-md shadow-[#493B2C]/10 hover:bg-[#D9A86C] transition-all duration-300"
+            class="rounded-2xl bg-[#F5E2C5] p-5 text-center shadow-md shadow-[#493B2C]/10 transition-all duration-300 hover:bg-[#D9A86C] sm:p-6"
           >
             <img
               src="https://cdn.simpleicons.org/gmail/493B2C"
               alt="Gmail logo"
-              class="mx-auto h-8 w-8"
+              class="mx-auto h-7 w-7 sm:h-8 sm:w-8"
             />
             <h3 class="mt-3 font-bold text-[#493B2C]">Email</h3>
             <p class="mt-2 break-all text-sm text-[#493B2C]">
@@ -358,15 +324,15 @@
             href="https://github.com/Rjhayyy"
             target="_blank"
             rel="noopener noreferrer"
-            class="bg-[#F5E2C5] rounded-2xl p-6 text-center shadow-md shadow-[#493B2C]/10 hover:bg-[#D9A86C] transition-all duration-300"
+            class="rounded-2xl bg-[#F5E2C5] p-5 text-center shadow-md shadow-[#493B2C]/10 transition-all duration-300 hover:bg-[#D9A86C] sm:p-6"
           >
             <img
               src="https://cdn.simpleicons.org/github/493B2C"
               alt="GitHub logo"
-              class="mx-auto h-8 w-8"
+              class="mx-auto h-7 w-7 sm:h-8 sm:w-8"
             />
             <h3 class="mt-3 font-bold text-[#493B2C]">GitHub</h3>
-            <p class="mt-2 text-sm text-[#493B2C]">Explore my projects</p>
+            <p class="mt-2 text-sm text-[#493B2C]">Explore my Projects</p>
           </a>
 
           <!-- LinkedIn -->
@@ -374,17 +340,16 @@
             href="https://www.linkedin.com/in/rhonel-jhames-garcia-jr-6a010a422/"
             target="_blank"
             rel="noopener noreferrer"
-            class="bg-[#F5E2C5] rounded-2xl p-6 text-center shadow-md shadow-[#493B2C]/10 hover:bg-[#D9A86C] transition-all duration-300"
+            class="rounded-2xl bg-[#F5E2C5] p-5 text-center shadow-md shadow-[#493B2C]/10 transition-all duration-300 hover:bg-[#D9A86C] sm:p-6"
           >
-            <!--ICON DIDNT WORK, USED SVG INSTEAD-->
             <svg
               xmlns="http://www.w3.org/2000/svg"
               viewBox="0 0 24 24"
-              class="w-8 h-8 mx-auto"
+              class="mx-auto h-7 w-7 sm:h-8 sm:w-8"
               fill="#493B2C"
             >
               <path
-                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.245V9h3.414v1.561h.049c.476-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.245V9h3.414v1.561h.049c.476-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0-4.124zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
               />
             </svg>
             <h3 class="mt-3 font-bold text-[#493B2C]">LinkedIn</h3>
@@ -401,15 +366,9 @@
 
       window.addEventListener("scroll", () => {
         if (window.scrollY > 50) {
-          navbar.classList.replace("px-8", "px-3");
-          navbar.classList.replace("py-4", "py-1");
-          navbar.classList.replace("gap-8", "gap-3");
-          navbar.classList.add("scale-90");
+          navbar.classList.add("scale-85");
         } else {
-          navbar.classList.replace("px-3", "px-8");
-          navbar.classList.replace("py-1", "py-4");
-          navbar.classList.replace("gap-3", "gap-8");
-          navbar.classList.remove("scale-90");
+          navbar.classList.remove("scale-85");
         }
       });
     </script>
